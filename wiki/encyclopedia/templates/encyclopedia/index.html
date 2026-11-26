@@ -1,0 +1,20 @@
+{% extends "encyclopedia/layout.html" %}
+
+{% block title %}
+    Encyclopedia
+{% endblock %}
+
+{% block body %}
+    <h1 style="font-size: 30px; color: #333; font-weight: 600; margin-bottom: 25px;">All Pages</h1>
+
+    <ul style="list-style-type: none; padding-left: 0;">
+        {% for entry in entries %}
+            <li style="margin-bottom: 12px; padding: 10px 15px; background-color: #f8f9fa; border: 1px solid #e5e5e5; border-radius: 5px;">
+                <a href="wiki/{{entry}}" style="color: #3366cc; text-decoration: none; font-size: 16px;">
+                    {{ entry }}
+                </a>
+            </li>
+        {% endfor %}
+    </ul>
+
+{% endblock %}

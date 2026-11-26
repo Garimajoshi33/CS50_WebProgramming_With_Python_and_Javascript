@@ -1,0 +1,20 @@
+{% extends "encyclopedia/layout.html" %}
+
+{% block title %}
+    Edit Page
+{% endblock %}
+
+{% block body %}
+    <h1 style="font-size: 30px; color: #333; margin-bottom: 25px; font-weight: 600;">Edit Page</h1>
+
+    <form method="POST">
+        <div style="margin-bottom: 20px;">
+            {{ text_edit }}
+        </div>
+
+        {% csrf_token %}
+        <input type="submit" class="btn btn-primary" value="Save"
+               style="padding: 8px 25px; border-radius: 5px; font-size: 15px;">
+    </form>
+
+{% endblock %}
