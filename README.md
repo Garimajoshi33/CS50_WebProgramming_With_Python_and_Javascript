@@ -1,3 +1,20 @@
+# CS50W – Web Programming with Python and JavaScript
+
+This repository contains my implementations of the five projects from Harvard University's **CS50's Web Programming with Python and JavaScript** course. Each project explores different aspects of web development, using technologies such as Python, Django, JavaScript, HTML, and CSS.
+
+## Projects Overview
+
+| Project | Description | Demonstration |
+|---|---|---|
+| **Project 0 – Search** | Google-inspired search engine interface with regular, image, and advanced search. | [YouTube Demo](ADD_LINK_HERE) |
+| **Project 1 – Wiki** | Wikipedia-like encyclopedia supporting entry creation, editing, and searching. | [YouTube Demo](ADD_LINK_HERE) |
+| **Project 2 – Commerce** | E-commerce auction platform with listings, bidding, watchlists, and comments. | [YouTube Demo](ADD_LINK_HERE) |
+| **Project 3 – Mail** | Single-page email client for sending, receiving, replying to, and managing emails. | [YouTube Demo](ADD_LINK_HERE) |
+| **Project 4 – Network** | Social networking platform featuring posts, profiles, followers, and likes. | [YouTube Demo](ADD_LINK_HERE) |
+
+Each project has its own folder containing the source code and a dedicated README with its features, technologies, and setup instructions.
+
+
 # Project 0: Search – CS50W
 
 A front-end recreation of Google Search, Google Image Search, and Google Advanced Search, developed for **CS50's Web Programming with Python and JavaScript** by Harvard University.
