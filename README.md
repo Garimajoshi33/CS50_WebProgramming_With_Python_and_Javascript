@@ -6,7 +6,7 @@ This repository contains my implementations of the five projects from Harvard Un
 
 | Project | Description | Demonstration |
 |---|---|---|
-| **Project 0 – Search** | Google-inspired search engine interface with regular, image, and advanced search. | [YouTube Demo]([(https://youtu.be/xwtaK2XgO2g)]) |
+| **Project 0 – Search** | Google-inspired search engine interface with regular, image, and advanced search. | [YouTube Demo]([https://youtu.be/xwtaK2XgO2g]) |
 | **Project 1 – Wiki** | Wikipedia-like encyclopedia supporting entry creation, editing, and searching. | [YouTube Demo](ADD_LINK_HERE) |
 | **Project 2 – Commerce** | E-commerce auction platform with listings, bidding, watchlists, and comments. | [YouTube Demo](ADD_LINK_HERE) |
 | **Project 3 – Mail** | Single-page email client for sending, receiving, replying to, and managing emails. | [YouTube Demo](ADD_LINK_HERE) |
